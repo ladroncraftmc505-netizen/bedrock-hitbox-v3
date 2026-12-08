@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "bedrockhitboxv3",
+  "version": "${version}",
+  "name": "Bedrock Hitbox V3",
+  "description": "Bedrock-style upright body and hitbox while gliding with elytra. Toggle with /bedrockhitbox on|off",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.example.bedrockhitbox.BedrockElytra"],
+    "client": ["com.example.bedrockhitbox.BedrockElytraClient"]
+  },
+  "mixins": ["bedrockhitbox.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.14.21",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}
