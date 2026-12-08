@@ -11,8 +11,8 @@ import org.spongepowered.asm.mixin.injection.Redirect;
 public class BipedEntityModelMixin {
 	@Redirect(
 		method = "setAngles(Lnet/minecraft/entity/LivingEntity;FFFFF)V",
-		at = @At(value = "INVOKE", target = "Lnet/minecraft/entity/LivingEntity;getFallFlyingTicks()I"))
+		at = @At(value = "INVOKE", target = "Lnet/minecraft/entity/LivingEntity;getRoll()I"))
 	private int bedrockhitbox$noGlidePose(LivingEntity entity) {
-		return ElytraState.enabled ? 0 : entity.getFallFlyingTicks();
+		return ElytraState.enabled ? 0 : entity.getRoll();
 	}
 }
